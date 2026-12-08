@@ -8,6 +8,8 @@ I build tools for small newsrooms and for working with language models where acc
 
 **[misquote](https://github.com/Paulneumanndev/misquote)**: checks every quotation in a text word for word against its sources and flags altered or invented quotes. CLI, GitHub Action and an eval mode that measures how often a model misquotes. Python, no dependencies, MIT.
 
+**[numcheck](https://github.com/Paulneumanndev/numcheck)**: checks every figure in a text (amounts, percentages, counts, years) against its sources, allowing for rounding and hedges. English and German number formats, eval mode, GitHub Action. Python, no dependencies, MIT.
+
 ## Interests
 
 LLM applications and evaluation, editorial workflows, privacy by default (GDPR), email that renders everywhere.
