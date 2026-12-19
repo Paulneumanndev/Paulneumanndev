@@ -12,6 +12,8 @@ I build tools for small newsrooms and for working with language models where acc
 
 **[factdiff](https://github.com/Paulneumanndev/factdiff)**: compares two versions of a text and lists only the facts that changed: figures, quotes, names, negations. For checking AI edits and rewrites. Python, no dependencies, MIT.
 
+**[groundbench](https://github.com/Paulneumanndev/groundbench)**: a small, reproducible benchmark of how often language models misquote sources, credit the wrong speaker or invent figures when they write from press releases and transcripts. Scored with misquote and numcheck, no model as judge. Python, MIT.
+
 ## Interests
 
 LLM applications and evaluation, editorial workflows, privacy by default (GDPR), email that renders everywhere.
